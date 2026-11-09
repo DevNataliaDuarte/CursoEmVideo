@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Formulário</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container{
+            width: 500px;
+            height: 300px;
+            margin: auto;
+
+            display: flex;
+            flex-direction: row;
+
+            border-radius: 10px;
+            background-color: rgba(0, 0, 0, 0.596);
+        }
+        form {
+            padding: 10px;
+            margin: auto;
+        }
+        
+        div#img {
+            width: 300px;
+            height: 300px;
+
+            border-radius: 0 10px 10px 0;
+            background: black url(pexels-francisca-reyes-2161025931-37178897.jpg) center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Formulário</h1>
+    <div class="container">
+        <form action="../cadastro.php" method="post">
+            <div>
+                <label for="inome">Nome: </label>
+                <input type="text" name="nome" id="inome" placeholder="Nome">
+            </div>
+            <div>
+                <label for="imail">Email: </label>
+                <input type="email" name="Email" id="imail" placeholder="Email">
+            </div>
+            <div>
+                <label for="isenha">Senha: </label>
+                <input type="password" name="senha" id="isenha" placeholder="Senha">
+            </div>
+            <div>
+                <label for="imsg">Menssagem: </label> <br>
+                <textarea name="msg" id="imsg" minlength="10" maxlength="120"></textarea>
+            </div>
+            <div>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </div>
+        </form>
+        <div class="container2" id="img"></div>
+    </div>
+    
+    
+</body>
+</html>
