@@ -38,23 +38,34 @@
             border-radius: 0 10px 10px 0;
             background: black url(pexels-francisca-reyes-2161025931-37178897.jpg) center;
         }
+        label{
+            padding: 0 10px;
+        }
+        input{
+            padding: 5px 0;
+            border: 5px;
+        }
+        
+        #imsg {
+            height: 50px;
+        }
     </style>
 </head>
 <body>
     <h1>Formulário</h1>
     <div class="container">
-        <form action="../cadastro.php" method="post">
+        <form action="../cadastro.php" method="post" autocomplete="on">
             <div>
                 <label for="inome">Nome: </label>
-                <input type="text" name="nome" id="inome" placeholder="Nome">
+                <input type="text" name="nome" id="inome" placeholder="Nome" autocomplete="username">
             </div>
             <div>
                 <label for="imail">Email: </label>
-                <input type="email" name="Email" id="imail" placeholder="Email">
+                <input type="email" name="Email" id="imail" placeholder="Email" autocomplete="email">
             </div>
             <div>
                 <label for="isenha">Senha: </label>
-                <input type="password" name="senha" id="isenha" placeholder="Senha">
+                <input type="password" name="senha" id="isenha" placeholder="Senha" autocomplete="new-password">
             </div>
             <div>
                 <label for="imsg">Menssagem: </label> <br>
